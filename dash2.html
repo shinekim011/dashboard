@@ -160,7 +160,7 @@
   .exam-block{display:flex;flex-direction:column;min-height:0;}
   .exam-block h4{font-family:'Rajdhani',sans-serif;font-size:0.68vw;letter-spacing:0.08em;text-transform:uppercase;color:var(--amber);margin-bottom:0.3vh;font-weight:700;flex:none;}
   table.exam-table{width:100%;border-collapse:collapse;}
-  table.exam-table th, table.exam-table td{font-size:0.62vw;padding:0.34vh 0.4vw;border-bottom:1px solid var(--panel-line);text-align:left;line-height:1.25;}
+  table.exam-table th, table.exam-table td{font-size:0.62vw;padding:0.34vh 0.4vw;border-bottom:1px solid var(--panel-line);text-align:left;line-height:1.25;height:2.9vh;box-sizing:border-box;vertical-align:middle;}
   table.exam-table th{color:var(--text-hi);font-weight:600;}
   table.exam-table td{color:var(--text-hi);}
   table.exam-table td.round{color:var(--text-hi);font-weight:700;font-family:'Rajdhani',sans-serif;font-size:0.68vw;}
@@ -228,7 +228,7 @@
     .exam-panel .panel-title{font-size:4.2vw;}
     .exam-tables{grid-template-columns:1fr;gap:3vw;}
     .exam-block h4{font-size:3.4vw;}
-    table.exam-table th, table.exam-table td{font-size:3vw;padding:1.6vw 1.8vw;line-height:1.4;}
+    table.exam-table th, table.exam-table td{font-size:3vw;padding:1.6vw 1.8vw;line-height:1.4;height:8vw;}
     table.exam-table td.round{font-size:3.4vw;}
 
     footer{flex-direction:column;align-items:flex-start;gap:2vw;font-size:2.6vw;padding-top:2.5vw;margin-top:2.5vw;}
@@ -639,12 +639,14 @@ function setupCourseNameEditing(){
 const written = [
   {round:'제1회', apply:'1.5(화)~1.8(금)', test:'1.19(화)~1.23(토)', result:'1.29(금)'},
   {round:'제2회', apply:'3.15(월)~3.19(금)', test:'4.3(토)~4.8(목)', result:'4.21(수)'},
+  {round:'면제', apply:'필기면제자검정', test:'해당없음', result:'해당없음'},
   {round:'제3회', apply:'6.7(월)~6.10(목)', test:'6.26(토)~6.30(수)', result:'7.7(수)'},
   {round:'제4회', apply:'8.23(월)~8.26(목)', test:'9.21(화)~9.25(토)', result:'9.30(목)'}
 ];
 const practical = [
   {round:'제1회', apply:'2.2(화)~2.5(금)', test:'3.13(토)~3.31(수)', result:'1차4.9(금)·2차4.16(금)'},
   {round:'제2회', apply:'4.26(월)~4.29(목)', test:'5.29(토)~6.13(일)', result:'1차6.25(금)·2차7.2(금)'},
+  {round:'면제', apply:'5.10(월)~5.14(금)', test:'6.12(토)~6.23(수)', result:'1차7.9(금)·2차7.16(금)'},
   {round:'제3회', apply:'7.26(월)~7.29(목)', test:'8.28(토)~9.17(금)', result:'1차9.24(금)·2차9.30(목)'},
   {round:'제4회', apply:'10.5(화)~10.8(금)', test:'11.27(토)~12.15(수)', result:'1차12.24(금)·2차12.31(금)'}
 ];
